@@ -8,4 +8,4 @@ Cite: Wainwright MJ. (2019) High-Dimensional Statistics: A Non-Asymptotic Viewpo
 
 <ins>Mathematical Statistics and Data Analysis (Chapters 1-14)</ins> 
 
-Cite: Rice, J. A. (2006). Mathematical Statistics and Data Analysis. Belmont, CA. Duxbury Press.
+Cite: Rice, J. A. (2006) Mathematical Statistics and Data Analysis. Belmont, CA. Duxbury Press.
